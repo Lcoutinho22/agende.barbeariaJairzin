@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta
+        name="description"
+        content="Agende seu horário na Barbearia Jaizin do Corte. Especialistas em cortes clássicos, barba na navalha, barboterapia com vapor de ozônio e limpeza de pele profunda."
+    />
+    <meta
+        name="keywords"
+        content="barbearia, corte masculino, barba, barboterapia, limpeza de pele masculina, vapor de ozônio, barbeiro, agendamento"
+    />
+    <meta name="author" content="Barbearia Jaizin do Corte" />
+    <meta name="robots" content="index, follow" />
+
+    <meta property="og:type" content="website" />
+    <meta
+        property="og:title"
+        content="Barbearia Jaizin do Corte - Estilo e Cuidado Completo"
+    />
+    <meta
+        property="og:description"
+        content="Confira nossos serviços de barboterapia e limpeza de pele. Agende agora!"
+    />
+    <meta
+        property="og:image"
+        content="./image/logo-jair.jpeg"
+    />
+
+    <link
+        rel="icon"
+        type="image/jpeg"
+        href="./image/logo-jair.jpeg"
+    />
+
+    
+    <title>Barbearia Jaizin do Corte</title>
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;700;900&family=Rye&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+
+   <div class="glass-card">
+        <button class="theme-toggle" onclick="toggleTheme()"><i class="fas fa-sun"></i></button>
+
+        <div class="profile-section">
+            <img src="./image/logo-jair.jpeg" alt="Barbearia Jaizin do Corte" class="profile-img">
+            <h1>Barbearia Jaizin</h1>
+            <h1>do Corte</h1>
+            <h2>Jaizin</h2>
+            <p class="bio-text">Corte, barba e estilo com a qualidade que você merece.</p>
+        </div>
+
+        <div class="action-grid">
+            <a href="https://wa.me/5532988699091" class="btn-action">
+                <i class="fab fa-whatsapp"></i>
+                <span>Contato</span>
+                </a>
+            <a href="https://maps.app.goo.gl/Qiv6U3mWbPfkP3LP8" class="btn-action">
+                <i class="fas fa-location-arrow"></i>
+                <span>Como Chegar</span>
+                </a>
+        </div>
+
+        <div class="hours-section">
+            <div class="hours-title">
+                <i class="far fa-clock"></i>
+                Funcionamento
+                </div>
+            <div class="hours-row">
+                <span>Seg - Qua</span>
+                <span>
+                    <span class="badge-arrival">ORDEM DE CHEGADA</span>
+                </span>
+            </div>
+            <div class="hours-row">
+                <span>Qui - Sáb</span>
+                <span>
+                    <span class="badge-schedule">AGENDAMENTO</span>
+                </span>
+            </div>
+            <div class="hours-row">
+                <span>Domingo</span>
+                <span>FECHADO</span>
+            </div>
+        </div>
+
+        <div class="section-header">
+            <h3>Serviços</h3>
+        </div>
+
+
+        <div class="carousel-container">
+            <div class="nav-btn nav-left" onclick="scrollServices(-1)">
+                <i class="fas fa-chevron-left"></i>
+            </div>
+
+            <div class="carousel-track-manual" id="servicesTrack">
+                <div class="service-card">
+                    <img src="./image/corte e barba.jpeg">
+                    <div class="service-info">
+                        <h4>Corte e Barba</h4>
+                        <span>R$ 50,00</span>
+                    </div>
+                </div>
+
+                <div class="service-card">
+                    <img src="./image/corte pigmetação.jpeg">
+                    <div class="service-info">
+                        <h4>Corte e Pigmentação</h4>
+                        <span>R$ 70,00</span>
+                    </div>
+                </div>
+
+                <div class="service-card">
+                    <img src="./image/corte reflexo.jpeg">
+                    <div class="service-info">
+                        <h4>Cabelo e Reflexo</h4>
+                        <span>R$ 100,00</span>
+                    </div>
+                </div>
+
+                <div class="service-card">
+                    <img src="./image/corte sonbracelha.jpeg">
+                    <div class="service-info">
+                        <h4>Corte e Sombracelha</h4>
+                        <span>R$ 30,00</span>
+                    </div>
+                </div>
+
+                <div class="service-card">
+                    <img src="./image/nevou.jpeg">
+                    <div class="service-info">
+                        <h4>Corte e Nevou</h4>
+                        <span>R$ 100,00</span>
+                    </div>
+                </div>
+
+                <div class="service-card">
+                    <img src="./image/cabelo vermelho.jpeg">
+                    <div class="service-info">
+                        <h4>Corte e Colometria Vermelha</h4>
+                        <span>R$ 120,00</span>
+                    </div>
+                </div>
+
+                <div class="service-card">
+                    <img src="./image/cabelo azul.jpeg">
+                    <div class="service-info">
+                        <h4>Corte e Colometria Azul</h4>
+                        <span>R$ 120,00</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="nav-btn nav-right" onclick="scrollServices(1)">
+                <i class="fas fa-chevron-right"></i>
+            </div>
+        </div>
+
+        <div class="section-header" style="margin-top: 30px;">
+            <h3>Agende seu Horário</h3>
+        </div>
+        <div class="schedule-form">
+
+            <div class="form-group">
+                <label class="form-label">Seu Nome</label>
+                <input type="text" id="clientName" class="form-input" placeholder="Digite seu nome...">
+            </div>
+
+            <div class="form-group">
+                <label class="form-label">Serviço</label>
+                <select id="serviceSelect" class="form-select">
+                    <option value="Corte">Corte</option>
+                    <option value="Corte e Sombracelha">Corte e Sombracelha</option>
+                    <option value="Corte e Pigmentação">Corte e Pigmentação</option>
+                    <option value="Colometria Azul">Colometria Azul</option>
+                    <option value="Colometria Vermelha">Colometria Vermelha</option>
+                    <option value="Corte e Nevou">Corte e Nevou</option>
+                    <option value="Corte e Reflexo">Corte e Reflexo</option>
+                    <option value="Corte e Barba">Corte e Barba</option>
+                    <option value="Sombracelha">Sombracelha</option>
+                    <option value="Pezinho">Pezinho</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label class="form-label">Barbeiro</label>
+                <select id="barberSelect" class="form-select">
+                    <option value="Jaizin">Jaizin</option>
+                </select></div>
+            
+            <div class="form-group">
+                <label class="form-label">Selecione a Data</label>
+                <input type="date" id="dateSelect" class="form-input" onchange="checkDateRule()">
+            </div>
+
+            <div id="dynamicAlert" class="dynamic-alert"></div>
+
+            <div class="form-group" id="timeContainer" style="display:none;">
+
+                <label class="form-label">Horário Disponível</label>
+                <select id="timeSelect" class="form-select">
+                    <option value="07:10">07:10</option>
+                    <option value="08:50">08:50</option>
+                    <option value="09:30">09:30</option>
+                    <option value="10:10">10:10</option>
+                    <option value="10:50">10:50</option>
+                    <option value="13:00">13:00</option>
+                    <option value="13:40">13:40</option>
+                    <option value="14:20">14:20</option>
+                    <option value="15:00">15:00</option>
+                    <option value="15:40">15:40</option>
+                    <option value="16:20">16:20</option>
+                    <option value="17:00">17:00</option>
+                    <option value="17:40">17:40</option>
+                    <option value="18:20">18:20</option>
+                    <option value="19:00">19:00</option>
+                    <option value="19:40">19:40</option>
+                    <option value="20:20">20:20</option>
+                    <option value="21:00">21:00</option>
+                    <option value="21:40">21:40</option>
+                    <option value="22:20">22:20</option>
+                </select>
+            </div>
+
+            <button onclick="processBooking()" class="btn-schedule" id="actionButton">
+                <i class="fab fa-whatsapp"></i> 
+                <span>Escolha a Data</span>
+            </button>
+        </div>
+
+        <div class="section-header"><h3>Feedback</h3></div>
+        <div class="carousel-wrapper">
+            <div class="carousel-track-feedback">
+
+                <div class="feedback-card">
+                    <div class="stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p class="feedback-text">"Jaizin manda muito no disfarçado."</p>
+                    <span class="feedback-author">- Carlos Eduardo</span>
+                </div>
+
+                <div class="feedback-card">
+                    <div class="stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p class="feedback-text">"Melhor atendimento da região."</p>
+                    <span class="feedback-author">- Matheus S.</span>
+                </div>
+
+                <div class="feedback-card">
+                    <div class="stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p class="feedback-text">"Ambiente top e corte perfeito."</p>
+                    <span class="feedback-author">- João Paulo</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="cta-container">
+            <a href="#clientName" class="cta-box-final">
+                <h2 class="cta-title">Tapa no Visual</h2>
+                <p class="cta-sub">Garanta seu horário com o Jaizin</p>
+                <div class="cta-btn-inner">Agendar Agora</div>
+            </a>
+        </div>
+
+        <footer class="footer">
+            <div class="footer-icons">
+                <a href="https://www.instagram.com/junior_barbeiroooo?igsh=MWU5NGxhamQzem9vNg=="
+                target="_blank"><i class="fab fa-instagram"></i></a>
+            </div>
+            <p>© 2026 Barbearia Jaizin do Corte.</p>
+        </footer>
+    </div>
+
+<script src="./js/script.js"></script>
+</body>
+</html>
